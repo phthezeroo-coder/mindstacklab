@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mind Stack Lab Planner</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="brand">
+    <div class="brand-logo"></div>
+    <h1 class="title">MIND STACK LAB PLANNER</h1>
+  </div>
+  <p class="subtitle">Seu estudo. Seu ritmo. Seu propósito — tudo em um só lugar.</p>
+</header>
+
+<main class="container">
+  <!-- Para Hoje / To-do -->
+  <section class="card">
+    <h2>Para hoje</h2>
+    <div class="todo-header">
+      <input id="todo-input" class="todo-input" placeholder="Adicionar tarefa… (Enter)" />
+      <button id="add-btn" class="btn">Adicionar</button>
+    </div>
+    <ul id="todo-list" class="todo-list"></ul>
+    <div id="empty-state" class="empty" hidden>Nenhuma tarefa ainda. Comece adicionando algo acima ✨</div>
+  </section>
+
+  <!-- Menu -->
+  <section class="card">
+    <h2>Menu</h2>
+    <div class="menu-grid" id="menu">
+      <div class="menu-tile" data-section="sec-agenda"><h3>Agenda</h3></div>
+      <div class="menu-tile" data-section="sec-estudos"><h3>Estudos</h3></div>
+      <div class="menu-tile" data-section="sec-revisao"><h3>Revisão</h3></div>
+      <div class="menu-tile" data-section="sec-anotacoes"><h3>Anotações</h3></div>
+      <div class="menu-tile" data-section="sec-desempenho"><h3>Desempenho</h3></div>
+      <div class="menu-tile" data-section="sec-cronograma"><h3>Cronograma</h3></div>
+      <div class="menu-tile" data-section="sec-cronometro"><h3>Cronômetro</h3></div>
+      <div class="menu-tile" data-section="sec-login"><h3>Login</h3></div>
+    </div>
+
+    <div class="content">
+      <!-- Seções internas -->
+      <section id="sec-agenda" class="section"><h3>Agenda</h3><div class="calendar"></div></section>
+      <section id="sec-estudos" class="section"><h3>Estudos</h3><p>Gerencie seu plano de estudos aqui.</p></section>
+      <section id="sec-revisao" class="section">
+        <h3>Revisão</h3>
+        <div style="display:flex; gap:8px; margin-bottom:10px;">
+          <label>Mês: <select id="month-select"></select></label>
+          <label>Ano: <select id="year-select"></select></label>
+        </div>
+        <div id="review-calendar" class="calendar"></div>
+      </section>
+      <section id="sec-anotacoes" class="section"><h3>Anotações</h3><textarea></textarea></section>
+      <section id="sec-desempenho" class="section"><h3>Desempenho</h3><canvas id="studyChart"></canvas></section>
+      <section id="sec-cronograma" class="section"><h3>Cronograma</h3></section>
+      <section id="sec-cronometro" class="section"><h3>Cronômetro</h3></section>
+      <section id="sec-login" class="section"><h3>Login</h3></section>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

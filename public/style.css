@@ -1,0 +1,16 @@
+:root{
+  --bg:#0b0b10; --panel:#12121a; --panel-2:#161624;
+  --text:#e9e9f4; --muted:#bdbddb; --accent:#b64cff; --accent-2:#6a26ff;
+  --shadow:rgba(108,44,255,.35); --radius:22px; --radius-sm:16px;
+  --chrome: radial-gradient(80% 120% at 10% 0%, #2b0050 0%, transparent 60%),
+           radial-gradient(80% 120% at 90% 10%, #6a26ff 0%, transparent 55%),
+           radial-gradient(120% 120% at 50% 120%, #ff5bd0 0%, transparent 60%),
+           linear-gradient(135deg, #1a0a2b 0%, #08050f 70%);
+  --tile-grad: radial-gradient(120% 140% at 0% 0%, rgba(255,91,208,.35) 0%, rgba(255,91,208,0) 40%),
+              radial-gradient(120% 120% at 100% 0%, rgba(106,38,255,.55) 0%, rgba(106,38,255,0) 45%),
+              linear-gradient(135deg, #2a0f48 0%, #0e0a16 70%);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{ margin:0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); }
+/* Restante do CSS do seu código original */
